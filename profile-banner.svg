@@ -1,18 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
-<title id="title">Deepak Kaushik — Research, Product and Engineering</title>
-<desc id="desc">A navy and teal geometric banner with the name and professional focus.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-labelledby="bannerTitle bannerDesc">
+<title id="bannerTitle">Deepak Kaushik | Constructing the future, one problem at a time</title>
+<desc id="bannerDesc">Research, product and engineering portfolio identity with original Knowledge Sentinel graphic.</desc>
+<defs><linearGradient id="bannerBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080C1D"/><stop offset="0.62" stop-color="#142743"/><stop offset="1" stop-color="#103B45"/></linearGradient><pattern id="bannerGrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4AD7D0" stroke-opacity=".11"/></pattern><linearGradient id="stripe" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7D89FF"/><stop offset="1" stop-color="#7FFFE0"/></linearGradient></defs>
+<rect width="960" height="326" rx="18" fill="url(#bannerBg)"/>
+<rect width="960" height="326" rx="18" fill="url(#bannerGrid)"/>
+<path d="M18 55V18H55M18 271V308H55M905 18H942V55M905 308H942V271" fill="none" stroke="#70e2ce" stroke-width="2" opacity=".6"/>
+<rect x="44" y="36" width="108" height="5" rx="2.5" fill="url(#stripe)"/>
+<text x="44" y="72" fill="#93ECD9" font-size="13" font-family="Arial,sans-serif" letter-spacing="2.4" font-weight="700">THE KNOWLEDGE SENTINEL  //  DK</text>
+<text x="40" y="137" fill="#F3F7FF" font-size="53" font-family="Arial,sans-serif" font-weight="700">Deepak Kaushik</text>
+<text x="44" y="173" fill="#CDE4F0" font-size="21" font-family="Arial,sans-serif">Constructing the future, one problem at a time.</text>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700">
+<rect x="43" y="205" width="148" height="33" rx="6" fill="#152944" stroke="#7892EA"/><text x="117" y="226" fill="#C6D3FF" text-anchor="middle">01 / RESEARCH</text>
+<rect x="203" y="205" width="148" height="33" rx="6" fill="#133642" stroke="#4ECAC0"/><text x="277" y="226" fill="#A1F1DD" text-anchor="middle">02 / PRODUCT</text>
+<rect x="363" y="205" width="165" height="33" rx="6" fill="#152944" stroke="#7892EA"/><text x="445" y="226" fill="#C6D3FF" text-anchor="middle">03 / ENGINEERING</text>
+</g>
+<path d="M44 260H604" stroke="#73C6CD" stroke-opacity=".45"/>
+<text x="44" y="284" fill="#91A9BF" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">RESEARCH DEEPLY  ·  BUILD RESPONSIBLY  ·  KEEP LEARNING</text>
+<svg x="650" y="12" width="302" height="302" viewBox="0 0 720 720">
+
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1830"/><stop offset="1" stop-color="#124A5C"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#76CED0" stroke-opacity=".10"/></pattern>
+<radialGradient id="back"><stop stop-color="#194b61"/><stop offset=".55" stop-color="#101d3f"/><stop offset="1" stop-color="#070b19"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35576d"/><stop offset=".55" stop-color="#14273e"/><stop offset="1" stop-color="#080f24"/></linearGradient>
+<linearGradient id="vis" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5b72f1"/><stop offset=".48" stop-color="#86ffed"/><stop offset="1" stop-color="#11bfc9"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#70d6d7" stroke-opacity=".13" fill="none"/></pattern>
 </defs>
-<rect x="0" y="0" width="960" height="220" rx="18" fill="url(#bg)"/>
-<rect x="0" y="0" width="960" height="220" rx="18" fill="url(#grid)"/>
-<path d="M745 27L836 27L918 108L836 190H745L663 108Z" stroke="#52D3BB" stroke-width="1.5" fill="none" opacity=".35"/>
-<path d="M783 55L838 55L891 108L838 162H783L730 108Z" stroke="#52D3BB" stroke-width="2" fill="none" opacity=".6"/>
-<circle cx="810" cy="108" r="34" fill="#12364C" stroke="#7DE4D0" stroke-width="2"/>
-<text x="810" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#F1F9FC">DK</text>
-<rect x="40" y="43" width="6" height="134" rx="3" fill="#63E0C5"/>
-<text x="63" y="67" fill="#8DE8D6" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">RESEARCH  /  PRODUCT  /  ENGINEERING</text>
-<text x="60" y="119" fill="#F5FAFF" font-family="Arial,sans-serif" font-size="44" font-weight="700">Deepak Kaushik</text>
-<text x="63" y="155" fill="#D2EAF1" font-family="Arial,sans-serif" font-size="19">Building explainable, secure and testable systems.</text>
+<circle cx="360" cy="360" r="342" fill="url(#back)" opacity=".75"/>
+<circle cx="360" cy="360" r="328" fill="url(#grid)" opacity=".65"/>
+<circle cx="360" cy="360" r="285" fill="none" stroke="#6277d5" stroke-opacity=".28" stroke-width="2"/>
+<circle cx="360" cy="360" r="269" fill="none" stroke="#43e8d0" stroke-width="5" stroke-dasharray="80 25 18 32 55 25 18 60" opacity=".48"/>
+<path d="M360 83 600 222 600 498 360 637 120 498 120 222Z" fill="none" stroke="#5bdad1" stroke-opacity=".35" stroke-width="2"/>
+<g fill="#96fff0"><circle cx="360" cy="83" r="6"/><circle cx="600" cy="222" r="6"/><circle cx="120" cy="222" r="6"/><circle cx="600" cy="498" r="5"/><circle cx="120" cy="498" r="5"/></g>
+<!-- Angular hood, inspired by a sentinel guarding knowledge -->
+<path d="M360 139 470 174 536 251 559 383 506 514 360 588 214 514 161 383 184 251 250 174Z" fill="#071224" stroke="#3ce1d7" stroke-width="4"/>
+<path d="M360 139 250 174 184 251 211 352 248 267 300 216 360 196Z" fill="#264a65"/>
+<path d="M360 139 470 174 536 251 509 352 472 267 420 216 360 196Z" fill="#22334e"/>
+<path d="M211 352 183 407 226 500 360 588 277 489 247 412Z" fill="#122032" stroke="#3d6479" stroke-width="2"/>
+<path d="M509 352 537 407 494 500 360 588 443 489 473 412Z" fill="#101a31" stroke="#405679" stroke-width="2"/>
+<!-- Faceted mask -->
+<path d="M360 211 426 236 477 299 472 403 428 472 360 515 292 472 248 403 243 299 294 236Z" fill="url(#metal)" stroke="#607a9d" stroke-width="2.5"/>
+<path d="M360 211 294 236 243 299 360 270 477 299 426 236Z" fill="#3f6274"/>
+<path d="M243 299 360 270 477 299 465 351 392 360 360 345 328 360 255 351Z" fill="#091322" stroke="#1daeb5" stroke-width="3"/>
+<path d="M260 315 333 300 347 319 319 338 263 333Z M460 315 387 300 373 319 401 338 457 333Z" fill="url(#vis)"/>
+<path d="M360 347 338 402 360 418 382 402Z" fill="#182b42" stroke="#4f7588" stroke-width="2"/>
+<path d="M272 369 328 382 324 411 293 426 274 405Z M448 369 392 382 396 411 427 426 446 405Z" fill="#1e3950"/>
+<path d="M298 444 360 427 422 444 397 480 360 500 323 480Z" fill="#0a182a" stroke="#486986" stroke-width="2"/>
+<path d="M324 456 396 456M335 469 385 469" stroke="#73eacb" stroke-width="3" opacity=".9"/>
+<path d="M360 207 360 259M360 515 360 567" stroke="#69eddb" stroke-width="4"/>
+<path d="M156 360H116L93 337M564 360H604L627 337" stroke="#83eddb" fill="none" stroke-width="3" opacity=".7"/>
+<circle cx="93" cy="337" r="5" fill="#8bf4e6"/><circle cx="627" cy="337" r="5" fill="#8bf4e6"/>
+</svg>
 </svg>
