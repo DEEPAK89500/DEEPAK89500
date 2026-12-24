@@ -1,38 +1,42 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Deepak Kaushik — Research, Product and Engineering" width="100%" />
+  <img src="./profile-banner.svg" alt="Deepak Kaushik — The Knowledge Sentinel: research, product and engineering" width="100%" />
 </p>
 
-<p align="center"><strong>Computer Science Researcher · EdTech Product Lead · Developer</strong></p>
-<p align="center"><code>Ph.D. in progress (Blockchain Security)</code> &nbsp; <code>UGC NET qualified</code> &nbsp; <code>GATE qualified</code></p>
+<p align="center"><strong>Computer Science Researcher &nbsp;·&nbsp; EdTech Product Lead &nbsp;·&nbsp; Developer</strong></p>
+<p align="center"><code>Ph.D. in progress · Blockchain Security</code> &nbsp; <code>UGC NET</code> &nbsp; <code>GATE</code></p>
+
+> Research deeply. Build responsibly. Keep learning.
 
 I work at the intersection of cybersecurity research, education technology and software product development. I enjoy translating complex problems into explainable, testable systems.
 
-## 🔭 Three areas of focus
+## 01 / What I explore
 
-| Research | Product leadership | Engineering |
+| 🔐 Research | 🧭 Product leadership | ⚙️ Engineering |
 | :--- | :--- | :--- |
-| Blockchain security, IoT security, digital identity and privacy-preserving access control | Requirements, assessment workflows, prioritisation, quality assurance and delivery for academic technology | Full-stack development, reproducible experiments, system design and AI-assisted software prototyping |
+| Blockchain & IoT security<br>Digital identity<br>Privacy-preserving access control | Requirements & workflow design<br>Prioritisation & quality assurance<br>Academic technology delivery | Full-stack development<br>System design & reproducible experiments<br>AI-assisted prototyping |
 
-## 🛠️ Technical toolkit
+## 02 / Technical toolkit
 
-| Area | Skills |
+**Languages** &nbsp; `Python` &nbsp; `C` &nbsp; `C++` &nbsp; `Solidity`
+
+**Security** &nbsp; `Cybersecurity` &nbsp; `Blockchain` &nbsp; `IoT` &nbsp; `Zero-knowledge proofs`
+
+**Product & engineering** &nbsp; `Requirements` &nbsp; `QA` &nbsp; `Analytics` &nbsp; `Release coordination`
+
+## 03 / Currently building and learning
+
+| Focus | Current direction |
 | :--- | :--- |
-| Languages | `Python` · `C` · `C++` · `Solidity` |
-| Security & research | `Cybersecurity` · `Blockchain` · `IoT` · `Zero-knowledge proofs` |
-| Product | `Requirements` · `Workflow design` · `QA` · `Analytics` · `Release coordination` |
+| 📊 Research dashboard | Private fictional-data prototype |
+| 🔬 Security research | Reproducible blockchain-enabled security examples |
+| 💻 Developer growth | Practical learning workflows, DSA and SQL |
 
-## 🌱 Currently building and learning
+## 04 / My workflow
 
-- Private, fictional-data research dashboard prototype.
-- Reproducible examples of blockchain-enabled security.
-- Practical learning workflows, data structures and algorithms, and SQL.
+`DISCOVER` → `DESIGN` → `BUILD` → `TEST` → `LEARN`
 
-## 🧭 How I work
-
-**Discover → Design → Build → Test → Learn**
-
-I value clear documentation, well-defined acceptance tests and honest evaluation of results.
+Clear requirements. Testable designs. Reproducible experiments. Honest evaluation.
 
 ---
 
-<p align="center"><em>Public portfolio repositories will be linked here after review, sanitisation and publication.</em></p>
+<p align="center"><em>Building a public portfolio of reviewed, reproducible projects.</em></p>
